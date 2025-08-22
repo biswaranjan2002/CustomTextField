@@ -1,0 +1,27 @@
+.custom-text-field {
+    -fx-background-color: transparent;
+}
+
+.custom-text-field .text-field {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-border-color: #666;
+    -fx-border-radius: 10;
+    -fx-border-width: 1.5;
+
+}
+
+
+.floating-label {
+    -fx-floatingText-fill: #555;
+    -fx-font-weight: bold;
+    -fx-background-color: transparent;
+}
+
+.floating-label-up {
+    -fx-floatingText-fill: #555;
+    -fx-font-weight: bold;
+    -fx-background-color:white;
+    -fx-padding: 0;
+}
+

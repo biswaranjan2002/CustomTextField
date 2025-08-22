@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import org.raymedis.customtextfield.utils.CustomTextField?>
+
+<?import javafx.scene.control.Button?>
+<VBox alignment="CENTER" maxHeight="600.0" maxWidth="600.0" minHeight="600.0" minWidth="600.0" prefHeight="600.0" prefWidth="600.0" spacing="20.0" stylesheets="@../../../Styles/Style.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/24.0.1" fx:controller="org.raymedis.customtextfield.HelloController">
+    <children>
+        <CustomTextField fx:id="textfield1" floatingText="Comments" prefHeight="150" prefWidth="400" maxHeight="150" maxWidth="400" fontSize="24" styleClass="custom-text-field"/>
+        <CustomTextField fx:id="textfield2" floatingText="Biswa" prefHeight="90" prefWidth="200" maxHeight="90" maxWidth="200" fontSize="24" styleClass="custom-text-field"/>
+        <Button onAction="#click" text="Click Me" prefHeight="90" prefWidth="200" maxHeight="90" maxWidth="200"></Button>
+    </children>
+</VBox>
